@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the article below.
+title: "AKUDENTAL-WBF: code, predictions and weights"
+type: software
+version: "1.0"
+date-released: "2026-12-26"
+license: AGPL-3.0-only
+repository-code: "https://github.com/ymyurdakul/AKUDENTAL-WBF"
+authors:
+  - family-names: Yurdakul
+    given-names: Mustafa
+    orcid: "https://orcid.org/0000-0003-0562-4931"
+  - family-names: Ulusoy
+    given-names: Derya
+    orcid: "https://orcid.org/0009-0005-9017-6003"
+  - family-names: Tassoker
+    given-names: Melek
+    orcid: "https://orcid.org/0000-0003-2062-5713"
+preferred-citation:
+  type: article
+  title: "A weighted boxes fusion ensemble of YOLO detectors for tooth numbering and restoration detection on panoramic radiographs"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Yurdakul
+      given-names: Mustafa
+    - family-names: Ulusoy
+      given-names: Derya
+    - family-names: Tassoker
+      given-names: Melek
