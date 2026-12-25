@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+work/
+predictions/dentex/
+training/repo/
+training/data/
+training/data_report.json
+training/weights_pretrained/
+training/runs/
+training/eval/
+training/status/
+training/claims/
+*.pt
